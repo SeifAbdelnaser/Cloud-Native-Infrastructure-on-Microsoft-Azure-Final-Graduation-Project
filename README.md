@@ -207,32 +207,65 @@ Implemented:
 
 ### Azure Infrastructure
 
+![Azure virtual network showing the servers subnet with the domain controllers and the client machines](Screenshots/screenshots/V-NET%20Structure.jpeg)
 
+![Static private IP address configured on the PDC network interface](Screenshots/screenshots/Azure-Infra.jpeg)
+
+![Inbound NSG rules allowing RDP, SSH, HTTP and HTTPS, with a deny rule for a management range](Screenshots/screenshots/Azure-NSG.jpeg)
+
+![Port 3389 reachability tests from the PDC to the other servers](Screenshots/screenshots/Test-Connection_PDC.jpeg)
 
 ### Active Directory
 
+![Active Directory Users and Computers showing the departmental OUs and the joined computers](Screenshots/screenshots/AD-Users%20and%20Computers.jpeg)
 
+![Server Manager on the PDC showing the domain, the static IP and the Windows Server 2022 build](Screenshots/screenshots/PDC-Server.jpeg)
+
+![id and su for a domain user on the Linux server, showing the Active Directory SIDs and groups](Screenshots/screenshots/Authentications.jpeg)
 
 ### Group Policy
 
+![Account lockout policy: four invalid attempts, a sixty minute lockout and the same reset window](Screenshots/screenshots/Group%20Policy%20-%20Account%20Lockout%20Thresholds.jpeg)
 
+![Password policy: three passwords remembered, sixty day maximum age, six character minimum with complexity](Screenshots/screenshots/Group%20Policy%20-%20Password%20Constraints.jpeg)
+
+![Remote Desktop policy enabled for domain users](Screenshots/screenshots/Group%20Policy%20-%20Enable%20RDP.jpeg)
+
+![Drive map preference assigning the M: drive to the Departments share](Screenshots/screenshots/Group%20Policy%20-%20Automated%20Drive%20Provisioning.jpeg)
 
 ### DNS
 
+![Forward lookup zone for Final.Local with the PDC, ADC and www host records](Screenshots/screenshots/DNS%20Manager.jpeg)
 
+![Ping tests from the Windows 11 client to the PDC, the ADC and the web server](Screenshots/screenshots/Test-Connection_Client.jpeg)
 
 ### Samba
 
+![smb.conf Departments share with veto files blocking executables and media](Screenshots/screenshots/Samba%20File%20Server.jpeg)
 
+![getfacl on the Departments share showing the Active Directory group ACLs and the sticky bit](Screenshots/screenshots/Advanced%20Data%20Governance%20ACLs.jpeg)
+
+![repquota report showing the per-user storage limits on the share](Screenshots/screenshots/Storage%20Quota%20Assignment.jpeg)
+
+![Attempt to create a .exe inside the share refused with permission denied](Screenshots/screenshots/ntelligent%20File%20Screening.jpeg)
 
 ### Nginx Reverse Proxy
 
+![Nginx site configuration with an upstream of both IIS backends and the proxy headers](Screenshots/screenshots/REVERSE%20PROXY.jpeg)
+
+![www.final.local served through Nginx, showing the IIS backend page](Screenshots/screenshots/IIS%20Backends%20Behind%20&%20Nginx%20Front%20Door.jpeg)
+
+![Repeated requests alternating between the PDC and ADC backends, with the X-Backend-Server header](Screenshots/screenshots/Traffic%20Distributed%20Across%20Both%20Backends.jpeg)
 
 ### Docker
 
+![docker ps showing the nginx container running and published on port 8080](Screenshots/screenshots/CONTAINERIZATION%20-%20Docker.jpeg)
 
 ### Backup Automation
 
+![tar archive of the shares and the web root written to the backup mount](Screenshots/screenshots/Backup.jpeg)
+
+![The archive opened as binary, confirming the backup is compressed rather than plain files](Screenshots/screenshots/Backup-Encrepted.jpeg)
 
 ## 🧪 Validation
 
