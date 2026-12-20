@@ -15,7 +15,7 @@
 
 This project demonstrates the design and implementation of a **Cloud-Native Enterprise Infrastructure** on Microsoft Azure.
 
-The environment simulates a production-ready enterprise network where Windows and Linux platforms operate under a unified infrastructure, providing centralized identity management, secure networking, highly available web services, enterprise file sharing, containerized workloads, and automated backup solutions.
+The environment simulates a production-ready enterprise network where Windows and Linux platforms operate under a unified infrastructure, providing centralized identity management, secure networking, highly available web services, enterprise file sharing, containerized workloads, and backup archiving on the Linux host.
 
 ---
 
@@ -27,7 +27,7 @@ The environment simulates a production-ready enterprise network where Windows an
 - Configure enterprise storage services
 - Implement Layer 7 Load Balancing
 - Deploy containerized workloads
-- Automate backup and disaster recovery
+- Back up the shared data and the web content, and keep a copy off the source server
 
 ---
 
@@ -69,7 +69,7 @@ The environment simulates a production-ready enterprise network where Windows an
  │ • Nginx Reverse Proxy      │
  │ • Samba                    │
  │ • Docker                   │
- │ • Automated Backup         │
+ │ • Backup Archiving         │
  │ • Linux AD Integration     │
  └────────────────────────────┘
 ```
@@ -191,15 +191,15 @@ Features
 
 ---
 
-## 💾 Backup & Disaster Recovery
+## 💾 Backup & Recovery
 
-Implemented:
+Backup was run by hand on the Ubuntu server: a tar archive of the Samba share and the web root, written to a separate backup mount and then checked. The two screenshots under Backup Archive show the command and the archive it produced.
 
-- Linux Cron Jobs
-- Automated Backups
-- Compressed Archives
-- Recovery Storage
-- Disaster Recovery Workflow
+- Compressed archives with tar and gzip
+- Backup written to a separate mount, off the source server
+- Archive checked after the run
+
+There is no cron job or timer for it in this repository, so nothing here shows a scheduled run.
 
 ---
 
@@ -269,7 +269,7 @@ Implemented:
 
 ![docker ps showing the nginx container running and published on port 8080](Screenshots/screenshots/CONTAINERIZATION%20-%20Docker.jpeg)
 
-### Backup Automation
+### Backup Archive
 
 ![tar archive of the shares and the web root written to the backup mount](Screenshots/screenshots/Backup.jpeg)
 
@@ -291,7 +291,7 @@ Implemented:
 
 ✔ Docker Deployment
 
-✔ Automated Backup
+✔ Backup archive created and checked
 
 ---
 
@@ -313,7 +313,7 @@ Implemented:
 - SSSD
 - Linux ACL
 - Bash
-- Cron Jobs
+- tar and gzip
 
 ---
 
@@ -326,8 +326,7 @@ Implemented:
 - Azure Networking
 - Storage Administration
 - High Availability
-- Automation
-- Disaster Recovery
+- Backup and archiving on Linux
 - Technical Documentation
 
 ---
