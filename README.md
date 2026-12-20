@@ -1,5 +1,3 @@
-# Cloud-Native-Infrastructure-on-Microsoft-Azure-Final-Graduation-Project
-"Final Graduation Project: Cloud-Native Infrastructure on Microsoft Azure"
 # ☁️ Cloud-Native Infrastructure on Microsoft Azure
 
 > A cloud-native enterprise infrastructure deployed on Microsoft Azure, integrating Windows Server 2022, Ubuntu Server, Active Directory, Azure Networking, Nginx Reverse Proxy, Docker, and enterprise storage services.
