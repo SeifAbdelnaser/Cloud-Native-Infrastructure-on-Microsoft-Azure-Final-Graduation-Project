@@ -299,7 +299,7 @@ Developed as the final project for the **System Administration Internship at Edu
 
 # 🧑‍💻 My Part
 
-In this project I owned the cloud server side: the servers themselves, how they are organised on the network, and the policies that apply to them. I also took part in the backup work on the Ubuntu server, which was shared work rather than mine alone.
+In this project I owned Active Directory and DNS, the cloud servers themselves, and the Azure virtual network and NSG behind them, along with the policies that apply to them. I also took part in the backup work on the Ubuntu server, which was shared work rather than mine alone.
 
 ---
 
