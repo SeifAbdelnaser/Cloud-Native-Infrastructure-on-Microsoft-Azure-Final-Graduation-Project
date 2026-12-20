@@ -292,7 +292,7 @@ Developed as the final project for the **System Administration Internship at Edu
 
 # 👨‍💻 Author
 
-**Saif Abdelnasser**
+**Seif Abdelnaser**
 
 - [LinkedIn](https://www.linkedin.com/in/seif-abdelnaser-7a3b03226)
 - [GitHub](https://github.com/SeifAbdelnaser)
