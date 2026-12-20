@@ -223,6 +223,8 @@ Implemented:
 
 ![id and su for a domain user on the Linux server, showing the Active Directory SIDs and groups](Screenshots/screenshots/Authentications.jpeg)
 
+![Active Directory Administrative Center with the Enable Recycle Bin action for the domain](Screenshots/screenshots/Group%20Policy%20-%20Enable%20Recycle%20Bin.jpeg)
+
 ### Group Policy
 
 ![Account lockout policy: four invalid attempts, a sixty minute lockout and the same reset window](Screenshots/screenshots/Group%20Policy%20-%20Account%20Lockout%20Thresholds.jpeg)
@@ -232,6 +234,12 @@ Implemented:
 ![Remote Desktop policy enabled for domain users](Screenshots/screenshots/Group%20Policy%20-%20Enable%20RDP.jpeg)
 
 ![Drive map preference assigning the M: drive to the Departments share](Screenshots/screenshots/Group%20Policy%20-%20Automated%20Drive%20Provisioning.jpeg)
+
+![Inbound firewall rules created by policy, allowing Remote Desktop on TCP 3389](Screenshots/screenshots/Group%20Policy%20-%20Inbound%20Rule%20RDP.jpeg)
+
+![Control Panel and PC settings blocked for users by policy](Screenshots/screenshots/Group%20Policy%20-%20Prohibit%20access%20Control%20Pannel.jpeg)
+
+![All removable storage classes denied by policy](Screenshots/screenshots/Group%20Policy%20-%20Removable%20Storage%20Access.jpeg)
 
 ### DNS
 
