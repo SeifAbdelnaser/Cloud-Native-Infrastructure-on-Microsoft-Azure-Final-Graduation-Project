@@ -312,4 +312,6 @@ TODO: my contribution to this project goes here.
 - [LinkedIn](https://www.linkedin.com/in/seif-abdelnaser-7a3b03226)
 - [GitHub](https://github.com/SeifAbdelnaser)
 
+More of my hands-on work: [Red Hat Enterprise Linux Labs](https://github.com/SeifAbdelnaser/RedHat-Linux-Labs) - RHCSA-level RHEL labs.
+
 --------------------------------------------------------------------------------------------------------------------------------------
