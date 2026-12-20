@@ -299,9 +299,7 @@ Developed as the final project for the **System Administration Internship at Edu
 
 # 🧑‍💻 My Part
 
-<!-- TODO(Seif): replace the line below with one short paragraph in your own words: which servers you built, which services you configured, and what you had to troubleshoot. Delete this comment when you have written it. -->
-
-TODO: my contribution to this project goes here.
+In this project I owned the cloud server side: the servers themselves, how they are organised on the network, and the policies that apply to them. I also took part in the backup work on the Ubuntu server, which was shared work rather than mine alone.
 
 ---
 
