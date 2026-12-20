@@ -86,6 +86,7 @@ The environment simulates a production-ready enterprise network where Windows an
 
 - [Lab manual (PDF, 7 pages)](docs/lab-manual.pdf) - the project brief the work was built against: requirements, architecture mapping and verification targets.
 - [Presentation deck (PDF, 27 slides)](docs/presentation/cloud-native-project-presentation.pdf) - the graduation project presentation.
+- The `Scripts/` folder is mostly the stock configuration files that ship with cron, nginx and Samba on Ubuntu, kept for reference. The exception is the end of `smb.conf.txt`, where the project's Departments share is appended; the nginx settings the project actually used are in the reverse proxy screenshot, not in that folder.
 
 ---
 
