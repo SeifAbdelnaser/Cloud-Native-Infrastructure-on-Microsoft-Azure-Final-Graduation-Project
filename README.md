@@ -82,6 +82,13 @@ The environment simulates a production-ready enterprise network where Windows an
 
 ---
 
+# 📄 Documents
+
+- [Lab manual (PDF, 7 pages)](docs/lab-manual.pdf) - the project brief the work was built against: requirements, architecture mapping and verification targets.
+- [Presentation deck (PDF, 27 slides)](docs/presentation/cloud-native-project-presentation.pdf) - the graduation project presentation.
+
+---
+
 # 🖥 Virtual Machines
 
 | Machine | Role |
