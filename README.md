@@ -11,7 +11,7 @@
 
 ---
 
-# 📌 Overview
+## 📌 Overview
 
 This project demonstrates the design and implementation of a **Cloud-Native Enterprise Infrastructure** on Microsoft Azure.
 
@@ -19,7 +19,7 @@ The environment simulates a production-ready enterprise network where Windows an
 
 ---
 
-# 🎯 Project Objectives
+## 🎯 Project Objectives
 
 - Deploy secure Azure cloud infrastructure
 - Build an Active Directory environment
@@ -31,9 +31,9 @@ The environment simulates a production-ready enterprise network where Windows an
 
 ---
 
-# 🏗 Architecture
+## 🏗 Architecture
 
-## Infrastructure Overview
+### Infrastructure Overview
 
 ```
                     Microsoft Azure
@@ -76,20 +76,20 @@ The environment simulates a production-ready enterprise network where Windows an
 
 ---
 
-# 🖼 Architecture Diagram
+## 🖼 Architecture Diagram
 
 ![Architecture Diagram](Screenshots/Architecture%20Diagram.jpeg)
 
 ---
 
-# 📄 Documents
+## 📄 Documents
 
 - [Lab manual (PDF, 7 pages)](docs/lab-manual.pdf) - the project brief the work was built against: requirements, architecture mapping and verification targets.
 - [Presentation deck (PDF, 27 slides)](docs/presentation/cloud-native-project-presentation.pdf) - the graduation project presentation.
 
 ---
 
-# 🖥 Virtual Machines
+## 🖥 Virtual Machines
 
 | Machine | Role |
 |---------|------|
@@ -100,7 +100,7 @@ The environment simulates a production-ready enterprise network where Windows an
 
 ---
 
-# 🌐 Azure Infrastructure
+## 🌐 Azure Infrastructure
 
 - Azure Virtual Network
 - Network Security Groups (NSGs)
@@ -111,7 +111,7 @@ The environment simulates a production-ready enterprise network where Windows an
 
 ---
 
-# 🔐 Identity Management
+## 🔐 Identity Management
 
 - Active Directory Domain Services
 - DNS
@@ -124,7 +124,7 @@ The environment simulates a production-ready enterprise network where Windows an
 
 ---
 
-# 🐧 Linux Integration
+## 🐧 Linux Integration
 
 Ubuntu Server joined to Active Directory using:
 
@@ -136,7 +136,7 @@ Ubuntu Server joined to Active Directory using:
 
 ---
 
-# 📂 Storage Services
+## 📂 Storage Services
 
 Implemented:
 
@@ -148,7 +148,7 @@ Implemented:
 
 ---
 
-# 🌍 Web Services
+## 🌍 Web Services
 
 The project uses a Layer 7 Reverse Proxy.
 
@@ -179,7 +179,7 @@ Features:
 
 ---
 
-# 🐳 Docker
+## 🐳 Docker
 
 Docker Engine deployed on Ubuntu Server for containerized workloads.
 
@@ -191,7 +191,7 @@ Features
 
 ---
 
-# 💾 Backup & Disaster Recovery
+## 💾 Backup & Disaster Recovery
 
 Implemented:
 
@@ -203,38 +203,38 @@ Implemented:
 
 ---
 
-# 📷 Screenshots
+## 📷 Screenshots
 
-## Azure Infrastructure
-
-
-
-## Active Directory
+### Azure Infrastructure
 
 
 
-## Group Policy
+### Active Directory
 
 
 
-## DNS
+### Group Policy
 
 
 
-## Samba
+### DNS
 
 
 
-## Nginx Reverse Proxy
+### Samba
 
 
-## Docker
+
+### Nginx Reverse Proxy
 
 
-## Backup Automation
+### Docker
 
 
-# 🧪 Validation
+### Backup Automation
+
+
+## 🧪 Validation
 
 ✔ Active Directory Authentication
 
@@ -254,7 +254,7 @@ Implemented:
 
 ---
 
-# 🛠 Technologies
+## 🛠 Technologies
 
 - Microsoft Azure
 - Windows Server 2022
@@ -276,7 +276,7 @@ Implemented:
 
 ---
 
-# 📚 Skills Demonstrated
+## 📚 Skills Demonstrated
 
 - Cloud Infrastructure
 - Windows Administration
@@ -291,19 +291,19 @@ Implemented:
 
 ---
 
-# 👥 Team
+## 👥 Team
 
 Developed as the final project for the **System Administration Internship at Education For Employment (EFE)**.
 
 ---
 
-# 🧑‍💻 My Part
+## 🧑‍💻 My Part
 
 In this project I owned Active Directory and DNS, the cloud servers themselves, and the Azure virtual network and NSG behind them, along with the policies that apply to them. I also took part in the backup work on the Ubuntu server, which was shared work rather than mine alone.
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Seif Abdelnaser**
 
